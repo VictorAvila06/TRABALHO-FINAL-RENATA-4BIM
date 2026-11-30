@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pessoal de Victor Avila - Projetos">
+  <title>Projetos | Portfolio</title>
+  <link rel="icon" href="img\iconeportfolio.png" type="image/png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,600,700">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="cabecalho__conteudo">
+      <a class="logo" href="index.html">Victor Avila</a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="formacao.html">Formacao</a></li>
+          <li><a href="projetos.html" class="ativo">Projetos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h1>Projetos</h1>
+      <p>Alguns trabalhos que desenvolvi. Use os filtros para explorar.</p>
+      <div class="filtros">
+        <button class="botao ativo" type="button" data-categoria="todos">Todos</button>
+        <button class="botao botao--contorno" type="button" data-categoria="web">Web</button>
+        <button class="botao botao--contorno" type="button" data-categoria="javascript">JavaScript</button>
+        <button class="botao botao--contorno" type="button" data-categoria="css">CSS</button>
+      </div>
+      <p id="contador-projetos" role="status"></p>
+      <div id="grade-projetos" class="grade"></div>
+    </section>
+  </main>
+  <footer class="rodape">
+    <p><span id="ano-atual">2026</span> Victor Avila - Portfolio</p>
+    <p>
+      <a href="https://github.com/VictorAvila06" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:victor.avila@edu.unifil.br">Gmail</a>
+    </p>
+  </footer>
+  <button id="voltar-topo" type="button" aria-label="Voltar ao topo">Up</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

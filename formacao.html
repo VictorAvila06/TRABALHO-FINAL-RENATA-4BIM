@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pessoal de Victor Avila - Formacao">
+  <title>Formacao | Portfolio</title>
+  <link rel="icon" href="img\iconeportfolio.png" type="image/png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,600,700">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="cabecalho__conteudo">
+      <a class="logo" href="index.html">Victor Avila</a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="formacao.html" class="ativo">Formacao</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h1>Formacao</h1>
+      <p>Minha trajetoria academica e profissional.</p>
+      <div class="tabela-wrapper">
+        <table>
+          <caption>Trajetoria Academica e Profissional</caption>
+          <colgroup><col><col><col><col></colgroup>
+          <thead>
+            <tr>
+              <th rowspan="2">Periodo</th>
+              <th colspan="2">Formacao</th>
+              <th rowspan="2">Situacao</th>
+            </tr>
+            <tr>
+              <th>Curso</th>
+              <th>Instituicao</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>2021 - 2024</td><td>Ensino Medio</td><td>Colegio Maxi</td><td>Concluido</td></tr>
+            <tr><td>2026 - atual</td><td>Engenharia de Sofwtare</td><td>UniFil</td><td>Em andamento</td></tr>
+            <tr><td>2027</td><td>Estagio</td><td>Alguma empresa</td><td>Em andamento</td></tr>
+            <tr><td>2035</td><td>Empregado no Canada</td><td>Microsoft</td><td>Em andamento</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td colspan="4">*Sonhando alto talvez?</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Como aprendi front-end</h2>
+      <ol class="lista-passos">
+        <li>HTML: estrutura, semantica e acessibilidade</li>
+        <li>CSS: seletores, box model, flexbox, grid e animacoes</li>
+        <li>JavaScript: variaveis, funcoes, eventos e DOM</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Mini calculadora de media</h2>
+      <p>Pratica de funcoes, lacos e condicionais: digite 3 notas.</p>
+      <form id="form-media">
+        <fieldset>
+          <legend>Notas do aluno</legend>
+          <label for="nota1">Nota 1</label>
+          <input type="number" id="nota1" name="nota1" min="0" max="10" step="0.1" required>
+          <label for="nota2">Nota 2</label>
+          <input type="number" id="nota2" name="nota2" min="0" max="10" step="0.1" required>
+          <label for="nota3">Nota 3</label>
+          <input type="number" id="nota3" name="nota3" min="0" max="10" step="0.1" required>
+          <br>
+          <button class="botao" type="submit">Calcular media</button>
+          <p id="resultado-media" role="status"></p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer class="rodape">
+    <p><span id="ano-atual">2026</span> Victor Avila - Portfolio</p>
+    <p>
+      <a href="https://github.com/VictorAvila06" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:victor.avila@edu.unifil.br">Gmail</a>
+    </p>
+  </footer>
+  <button id="voltar-topo" type="button" aria-label="Voltar ao topo">Up</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

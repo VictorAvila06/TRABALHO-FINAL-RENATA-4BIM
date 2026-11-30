@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pessoal de Victor Avila - Contato">
+  <title>Contato | Portfolio</title>
+  <link rel="icon" href="img\iconeportfolio.png" type="image/png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,600,700">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="cabecalho__conteudo">
+      <a class="logo" href="index.html">Victor Avila</a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="formacao.html">Formacao</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html" class="ativo">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h1>Contato</h1>
+      <p>Conversa comigo ae!</p>
+      <form id="form-contato" novalidate>
+        <fieldset>
+          <legend>Fale comigo</legend>
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Nome" required minlength="3" maxlength="50">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" maxlength="300" placeholder="Escreva sua mensagem" required></textarea>
+          <small id="contador-caracteres">0/300 caracteres</small>
+          <p id="erro-formulario" class="mensagem-erro" role="alert"></p>
+          <button class="botao" type="submit">Enviar</button>
+          <p id="sucesso-formulario" class="mensagem-sucesso oculto" role="status"></p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer class="rodape">
+    <p><span id="ano-atual">2026</span> Victor Avila - Portfolio</p>
+    <p>
+      <a href="https://github.com/VictorAvila06" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:victor.avila@edu.unifil.br">Gmail</a>
+    </p>
+  </footer>
+  <button id="voltar-topo" type="button" aria-label="Voltar ao topo">Up</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
